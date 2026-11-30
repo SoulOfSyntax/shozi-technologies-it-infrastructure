@@ -1,83 +1,82 @@
-
 # Shozi Technologies — IT Infrastructure Project
 
-## 1. Business Overview
+## 1. Project Overview
 
-Shozi Technologies is a fictional South African technology company created for a practical IT infrastructure, systems administration, networking and technical support project.
+Shozi Technologies is a fictional South African technology company created for a hands-on IT infrastructure and systems administration project.
 
-The purpose of this project is to design, implement, manage and troubleshoot a simulated business IT environment using practical industry tools and technologies.
+This project involves building and managing a simulated business IT environment to develop practical skills in Windows Server administration, Active Directory, networking, cybersecurity and technical support.
 
-## 2. Company Profile
+The project is part of my ongoing self-directed learning and professional development in IT.
+
+## 2. Simulated Business Environment
 
 | Detail | Description |
 |---|---|
-| Company | Shozi Technologies |
+| Organisation | Shozi Technologies |
 | Industry | Technology |
-| Location | Pietermaritzburg, South Africa |
+| Location | South Africa |
 | Employees | 30 (simulated) |
-| Departments | 4 |
-| Environment | Small business IT infrastructure |
-
-### Departments
-
-- Administration
-- Finance
-- IT Support
-- Operations
+| Departments | Administration, Finance, IT Support and Operations |
+| Environment | Virtualised business IT lab |
 
 ## 3. Project Objectives
 
-The project aims to demonstrate practical knowledge and skills in:
-
-- Windows operating system administration
-- Windows Server configuration
-- Active Directory and user management
-- Group Policy and access permissions
-- Network configuration and troubleshooting
-- Cybersecurity fundamentals
-- IT service desk operations
-- PowerShell and administrative automation
+- Configure and manage a Windows Server environment.
+- Implement Active Directory Domain Services.
+- Create and manage users, groups and permissions.
+- Configure Group Policy.
+- Understand business networking and connectivity.
+- Practise Windows administration and troubleshooting.
+- Explore cybersecurity fundamentals and system security.
+- Develop practical IT support and service desk skills.
+- Explore PowerShell for administrative tasks.
 
 ## 4. Technologies and Tools
 
-The following tools will be explored and used as the project develops:
-
 - Oracle VirtualBox
-- Windows 10 / Windows Server
+- Windows Server 2022
+- Windows 10 Pro
 - Active Directory Domain Services
-- Group Policy
+- Group Policy Management
+- Windows Command Prompt
+- Windows PowerShell
 - Cisco Packet Tracer
-- Windows Command Prompt and PowerShell
 - Git and GitHub
 
-## 5. Infrastructure Plan
+## 5. Project Areas
 
-The simulated business environment will progressively include:
+The project is organised around the following practical areas:
 
-1. Business IT environment planning
-2. Windows Server and Active Directory
-3. Employee accounts, groups and permissions
-4. Network infrastructure and connectivity
-5. Security policies and system maintenance
-6. IT support scenarios and troubleshooting
+| Area | Focus |
+|---|---|
+| Windows Server | Installation, configuration and administration |
+| Active Directory | Domain services, users and groups |
+| Networking | IP addressing, DNS and connectivity |
+| Windows Support | Troubleshooting and client administration |
+| Cybersecurity | System protection, access control and security monitoring |
+| PowerShell | Administrative commands and automation |
+| IT Support | Practical troubleshooting scenarios |
 
-## 6. Documentation Approach
+## 6. Documentation
 
-Each practical task will document:
+Practical activities will be documented throughout the project, including:
 
-- Business requirement or problem
-- Environment and tools used
-- Implementation steps
-- Configuration details
+- Configuration procedures
+- Commands and tools used
+- Screenshots of completed tasks
 - Testing and verification
-- Problems encountered and resolutions
-- Supporting screenshots and diagrams
+- Troubleshooting and problem resolution
+- Technical concepts learned
 
-## 7. Project Status
+## 7. Project Progress
 
-**Status:** Planning and initial lab preparation.
+This project is actively being developed. Documentation and implementation details will be added as each practical task is completed and verified.
 
-This is an ongoing self-directed practical learning project. All company details and business scenarios are simulated.
+## 8. Disclaimer
+
+Shozi Technologies is a fictional organisation used exclusively for educational and portfolio purposes.
+
+All business scenarios, employees and infrastructure configurations are simulated.
 
 ---
 
